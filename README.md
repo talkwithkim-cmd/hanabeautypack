@@ -7,3 +7,9 @@ Korea-made cosmetic packaging landing page for HANA Packaging (HANA SANGSA / 하
 - Hosted on GitHub Pages (custom domain via `CNAME`)
 
 Source page is maintained in `index.html` on this repository only.
+
+## Setup notes
+
+- DNS: Cloudflare (DNS only records → GitHub Pages)
+- Email: Cloudflare Email Routing `sales@hanabeautypack.com` → `talkwithkim@gmail.com`
+- HTTPS: Enforce HTTPS enabled on GitHub Pages
